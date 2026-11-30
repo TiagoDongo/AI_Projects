@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c127hw7x1i0fv"]
+
+[ext_resource type="Script" uid="uid://dcvdi1nn0xi6j" path="res://scripts/test_maze.gd" id="1_yw7y4"]
+
+[node name="TestMaze" type="Node" unique_id=1575708361]
+script = ExtResource("1_yw7y4")
