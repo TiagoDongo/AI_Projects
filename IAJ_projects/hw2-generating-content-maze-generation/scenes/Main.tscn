@@ -9,9 +9,9 @@ position = Vector2(-1, 0)
 offset_right = 1155.0
 offset_bottom = 647.0
 theme_override_constants/margin_left = 10
-theme_override_constants/margin_top = 8
+theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
-theme_override_constants/margin_bottom = 8
+theme_override_constants/margin_bottom = 10
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=738875372]
 layout_mode = 2
