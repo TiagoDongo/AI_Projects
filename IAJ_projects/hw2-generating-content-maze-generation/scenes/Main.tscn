@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://q1jv1xyfa4vp"]
+
+[ext_resource type="StyleBox" uid="uid://cnlag1bigt77i" path="res://theme/panel.tres" id="1_elqb8"]
+
+[node name="Main" type="Node2D" unique_id=2124540152]
+position = Vector2(-1, 0)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1272240665]
+offset_right = 1155.0
+offset_bottom = 647.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=738875372]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/HBoxContainer" unique_id=109637495]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("1_elqb8")
+
+[node name="PanelContainer2" type="PanelContainer" parent="MarginContainer/HBoxContainer" unique_id=64737514]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.0
+theme_override_styles/panel = ExtResource("1_elqb8")
