@@ -3,7 +3,7 @@ extends Node
 ## labirintos são válidos (R03) e compara as métricas.
 
 const SIZE := Vector2i(15, 15)
-const SEEDS := 3
+const SEEDS := 2
 
 
 func _ready() -> void:

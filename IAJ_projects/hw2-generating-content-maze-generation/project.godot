@@ -11,11 +11,14 @@ config_version=5
 [application]
 
 config/name="HW2_Generating_Content_Maze_Generation"
+run/main_scene="uid://q1jv1xyfa4vp"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [display]
 
+window/size/viewport_width=1100
+window/size/viewport_height=678
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
