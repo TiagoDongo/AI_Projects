@@ -21,3 +21,4 @@ out/
 # Local Python environments
 .venv/
 venv/
+*.exe
